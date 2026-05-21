@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniMarket Don Pepe</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">MiniMarket Don Pepe</div>
+
+    <nav class="menu">
+        <a href="#">Inicio</a>
+        <a href="#productos-seccion">Productos</a>
+        <a href="#ofertas-seccion">Ofertas</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Contacto</a>
+        <button id="ver-carrito" class="btn-carrito">🛒 Carrito (<span id="contador-carrito">0</span>)</button>
+    </nav>
+</header>
+
+<div id="carrito-panel" class="carrito-sidebar">
+    <div class="carrito-header">
+        <h2>Tu Carrito</h2>
+        <button id="cerrar-carrito" class="btn-cerrar">&times;</button>
+    </div>
+    
+    <div id="carrito-lista" class="carrito-cuerpo">
+        <p class="carrito-vacio">El carrito está vacío.</p>
+    </div>
+
+    <div class="carrito-footer">
+        <h3>Total: <span id="carrito-total">S/ 0.00</span></h3>
+        <button id="vaciar-carrito" class="btn-vaciar">Vaciar Carrito</button>
+        <button class="btn-pagar" onclick="alert('¡Gracias por tu simulación de compra en Don Pepe!')">Proceder al Pago</button>
+    </div>
+</div>
+
+<section class="principal">
+    <div class="texto">
+        <h1>Market Express</h1>
+        <p>Encuentra productos de calidad al mejor precio cerca de ti.</p>
+        <button onclick="document.querySelector('.productos').scrollIntoView({behavior: 'smooth'})">Ver productos</button>
+    </div>
+
+    <div class="imagen">
+        <img src="descarga.png" alt="Minimarket">
+    </div>
+</section>
+
+<section id="ofertas-seccion" class="ofertas">
+    <h2>🔥 ¡Súper Ofertas de la Semana! 🔥</h2>
+    
+    <div class="carrusel-contenedor">
+        <button class="flecha flecha-izq" id="btn-izq">&#10094;</button>
+
+        <div class="carrusel-slides">
+            <div class="slide active">
+                <div class="oferta-card">
+                    <span class="etiqueta-descuento">-20%</span>
+                    <img src="combo1.png" alt="Combo Desayuno">
+                    <h3>Combo Desayuno Familiar</h3>
+                    <p class="descripcion">1 Litro de Leche + 1Kg de Azúcar + Pack de Galletas</p>
+                    <p class="precio-antes">Antes: S/ 11.70</p>
+                    <p class="precio-ahora">Ahora: S/ 9.30</p>
+                    <button class="btn-comprar" data-nombre="Combo Desayuno" data-precio="9.30">Agregar Oferta</button>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="oferta-card">
+                    <span class="etiqueta-descuento">-15%</span>
+                    <img src="combo2.png" alt="Combo Almuerzo">
+                    <h3>Combo Almuerzo Express</h3>
+                    <p class="descripcion">1Kg de Arroz + Fideos Spaghetti + Trozos de Atún</p>
+                    <p class="precio-antes">Antes: S/ 12.50</p>
+                    <p class="precio-ahora">Ahora: S/ 10.50</p>
+                    <button class="btn-comprar" data-nombre="Combo Almuerzo" data-precio="10.50">Agregar Oferta</button>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="oferta-card">
+                    <span class="etiqueta-descuento">-30%</span>
+                    <img src="combo3.png" alt="Combo Limpieza">
+                    <h3>Combo Limpieza Total</h3>
+                    <p class="descripcion">Detergente 800g + 2 Jabones de Tocador</p>
+                    <p class="precio-antes">Antes: S/ 13.90</p>
+                    <p class="precio-ahora">Ahora: S/ 9.90</p>
+                    <button class="btn-comprar" data-nombre="Combo Limpieza" data-precio="9.90">Agregar Oferta</button>
+                </div>
+            </div>
+        </div>
+
+        <button class="flecha flecha-der" id="btn-der">&#10095;</button>
+    </div>
+</section>
+
+<section id="productos-seccion" class="productos">
+    <h2>Productos Destacados</h2>
+
+    <div class="contenedor-productos">
+        <div class="card"><img src="arroz.jpg" alt="Arroz"><h3>Arroz</h3><p>S/ 4.50</p><button class="btn-comprar" data-nombre="Arroz" data-precio="4.50">Comprar</button></div>
+        <div class="card"><img src="leche.jpg" alt="Leche"><h3>Leche</h3><p>S/ 3.80</p><button class="btn-comprar" data-nombre="Leche" data-precio="3.80">Comprar</button></div>
+        <div class="card"><img src="pan.jpg" alt="Pan"><h3>Pan</h3><p>S/ 0.50</p><button class="btn-comprar" data-nombre="Pan" data-precio="0.50">Comprar</button></div>
+        <div class="card"><img src="gaseosa.jpg" alt="Gaseosa"><h3>Gaseosa</h3><p>S/ 2.50</p><button class="btn-comprar" data-nombre="Gaseosa" data-precio="2.50">Comprar</button></div>
+        <div class="card"><img src="aceite.jpg" alt="Aceite"><h3>Aceite 1L</h3><p>S/ 8.20</p><button class="btn-comprar" data-nombre="Aceite 1L" data-precio="8.20">Comprar</button></div>
+        <div class="card"><img src="huevos.jpg" alt="Huevos"><h3>Huevos (x30)</h3><p>S/ 14.50</p><button class="btn-comprar" data-nombre="Huevos x30" data-precio="14.50">Comprar</button></div>
+        <div class="card"><img src="azucar.jpg" alt="Azúcar"><h3>Azúcar 1Kg</h3><p>S/ 3.90</p><button class="btn-comprar" data-nombre="Azúcar 1Kg" data-precio="3.90">Comprar</button></div>
+        <div class="card"><img src="cafe.jpg" alt="Café"><h3>Café Instantáneo</h3><p>S/ 7.50</p><button class="btn-comprar" data-nombre="Café Instantáneo" data-precio="7.50">Comprar</button></div>
+        <div class="card"><img src="fideos.jpg" alt="Fideos"><h3>Fideos Spaghetti</h3><p>S/ 2.80</p><button class="btn-comprar" data-nombre="Fideos Spaghetti" data-precio="2.80">Comprar</button></div>
+        <div class="card"><img src="atun.jpg" alt="Atún"><h3>Trozos de Atún</h3><p>S/ 5.20</p><button class="btn-comprar" data-nombre="Trozos de Atún" data-precio="5.20">Comprar</button></div>
+        <div class="card"><img src="lentejas.jpg" alt="Lentejas"><h3>Lentejas 500g</h3><p>S/ 3.50</p><button class="btn-comprar" data-nombre="Lentejas 500g" data-precio="3.50">Comprar</button></div>
+        <div class="card"><img src="sal.jpg" alt="Sal"><h3>Sal Yodada 1Kg</h3><p>S/ 1.80</p><button class="btn-comprar" data-nombre="Sal Yodada 1Kg" data-precio="1.80">Comprar</button></div>
+        <div class="card"><img src="mantequilla.jpg" alt="Mantequilla"><h3>Mantequilla 200g</h3><p>S/ 4.20</p><button class="btn-comprar" data-nombre="Mantequilla 200g" data-precio="4.20">Comprar</button></div>
+        <div class="card"><img src="papas.jpg" alt="Papas Lays"><h3>Papas Fritas Snacks</h3><p>S/ 3.00</p><button class="btn-comprar" data-nombre="Papas Fritas" data-precio="3.00">Comprar</button></div>
+        <div class="card"><img src="galleta.jpg" alt="Galletas"><h3>Galletas de Soda</h3><p>S/ 4.00</p><button class="btn-comprar" data-nombre="Galletas de Soda" data-precio="4.00">Comprar</button></div>
+        <div class="card"><img src="detergente.jpg" alt="Detergente"><h3>Detergente 800g</h3><p>S/ 8.50</p><button class="btn-comprar" data-nombre="Detergente 800g" data-precio="8.50">Comprar</button></div>
+        <div class="card"><img src="jabon.jpg" alt="Jabón"><h3>Jabón de Tocador</h3><p>S/ 2.70</p><button class="btn-comprar" data-nombre="Jabón de Tocador" data-precio="2.70">Comprar</button></div>
+        <div class="card"><img src="yogurt.jpg" alt="Yogurt"><h3>Yogurt 1L</h3><p>S/ 6.50</p><button class="btn-comprar" data-nombre="Yogurt 1L" data-precio="6.50">Comprar</button></div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 MiniMarket Don Pepe - Todos los derechos reservados</p>
+</footer>
+
+<script>
+    // Arreglo para almacenar los productos agregados
+    let carrito = [];
+
+    // Captura de elementos de la interfaz
+    const contadorCarrito = document.getElementById('contador-carrito');
+    const carritoPanel = document.getElementById('carrito-panel');
+    const carritoLista = document.getElementById('carrito-lista');
+    const carritoTotal = document.getElementById('carrito-total');
+    
+    const btnVerCarrito = document.getElementById('ver-carrito');
+    const btnCerrarCarrito = document.getElementById('cerrar-carrito');
+    const btnVaciarCarrito = document.getElementById('vaciar-carrito');
+
+    // 1. ABRIR Y CERRAR EL PANEL DEL CARRITO
+    btnVerCarrito.addEventListener('click', () => {
+        carritoPanel.classList.add('open');
+    });
+
+    btnCerrarCarrito.addEventListener('click', () => {
+        carritoPanel.classList.remove('open');
+    });
+
+    // 2. DETECTAR CLICKS EN LOS BOTONES COMPRAR
+    document.addEventListener('click', (evento) => {
+        if (evento.target.classList.contains('btn-comprar')) {
+            const nombre = evento.target.getAttribute('data-nombre');
+            const precio = parseFloat(evento.target.getAttribute('data-precio'));
+
+            // Añadir objeto al arreglo del carrito
+            carrito.push({ nombre, precio });
+
+            // Ejecutar actualizaciones visuales
+            actualizarInterfazCarrito();
+            animarBotonCarrito();
+        }
+    });
+
+    // 3. ACTUALIZAR TODO EL CONTENIDO DEL PANEL LATERAL
+    function actualizarInterfazCarrito() {
+        // Actualizar número en el Navbar
+        contadorCarrito.textContent = carrito.length;
+
+        // Limpiar el contenedor del carrito
+        carritoLista.innerHTML = '';
+
+        if (carrito.length === 0) {
+            carritoLista.innerHTML = '<p class="carrito-vacio">El carrito está vacío.</p>';
+            carritoTotal.textContent = 'S/ 0.00';
+            return;
+        }
+
+        // Renderizar cada producto dentro del panel lateral
+        let total = 0;
+        carrito.forEach((producto) => {
+            total += producto.price || producto.precio;
+            
+            const item = document.createElement('div');
+            item.classList.add('carrito-item');
+            item.innerHTML = `
+                <span>${producto.nombre}</span>
+                <strong>S/ ${(producto.precio).toFixed(2)}</strong>
+            `;
+            carritoLista.appendChild(item);
+        });
+
+        // Actualizar el costo total
+        carritoTotal.textContent = `S/ ${total.toFixed(2)}`;
+    }
+
+    // 4. ANIMACIÓN DE SACUDIDA AL BOTÓN DEL NAVBAR
+    function animarBotonCarrito() {
+        btnVerCarrito.classList.add('shake');
+        // Eliminar la clase después de que termine la animación CSS para que pueda repetirse
+        setTimeout(() => {
+            btnVerCarrito.classList.remove('shake');
+        }, 400);
+    }
+
+    // 5. VACIAR EL CARRITO
+    btnVaciarCarrito.addEventListener('click', () => {
+        carrito = [];
+        actualizarInterfazCarrito();
+    });
+
+    // 6. CONTROL DEL CARRUSEL DE OFERTAS
+    const slides = document.querySelectorAll('.slide');
+    const btnIzq = document.getElementById('btn-izq');
+    const btnDer = document.getElementById('btn-der');
+    let indexActual = 0;
+
+    function mostrarSlide(index) {
+        slides[indexActual].classList.remove('active');
+        indexActual = (index + slides.length) % slides.length;
+        slides[indexActual].classList.add('active');
+    }
+
+    btnDer.addEventListener('click', () => mostrarSlide(indexActual + 1));
+    btnIzq.addEventListener('click', () => mostrarSlide(indexActual - 1));
+
+    setInterval(() => {
+        mostrarSlide(indexActual + 1);
+    }, 4000);
+</script>
+
+</body>
+</html>
